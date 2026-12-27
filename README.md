@@ -2,9 +2,9 @@
 
 Realistic vapour for propellant vents: clouds on the pad, streaks in flight, haze and ice in space. A small library for other mods.
 
-![Vapour from the vents of a StarCraft on the pad](images/vent_4k_1.png)
+![Vapour from the vents of a StarCraft on the pad](images/vapour_pad.jpg)
 
-VaporLib adds no parts and does nothing on its own: install it together with a mod that uses it. **Project StarCraft** will use it from version 2.0.0.1 for the vents on its ships and boosters.
+VaporLib adds no parts and does nothing on its own: install it together with a mod that uses it. [Project StarCraft](https://github.com/spaceedavzz/Project-StarCraft) will use it from version 2.0.0.1 for the vents on its ships and boosters.
 
 ## What it looks like
 
@@ -13,13 +13,15 @@ VaporLib adds no parts and does nothing on its own: install it together with a m
 - **In space:** a wide, soft haze with tiny flakes of ice
 - The vapour takes its light from the sun, so it does not glow at night
 
+![The whole ship with its vents open](images/vapour_ship.jpg)
+
 ## Requirements
 
 KSP 1.12.x. No other mods: VaporLib uses KSP's own particles.
 
 ## Installation
 
-1. Download the zip from the Releases page.
+1. Download the zip from the [Releases](../../releases) page.
 2. Copy its `GameData` folder into your KSP folder.
 
 ## For modders
@@ -44,9 +46,15 @@ MODULE:NEEDS[VaporLib]
 
 Put the module after your other modules, so that saved ships keep their settings.
 
+## Building
+
+- **Plugin:** run `build.bat` in `GameData/VaporLib/Source/Plugin`, with the `VaporLib` folder inside your KSP's `GameData`. It uses the C# compiler that comes with Windows.
+- **Textures:** `streaks.py` and `vapour_puffs.py` in `GameData/VaporLib/Source/tools` draw them (Python with numpy and Pillow).
+- **Release zip:** `python release/make_release_zip.py`
+
 ## Problems?
 
-Open an issue with a screenshot and your `KSP.log`.
+Open an [issue](../../issues) with a screenshot and your `KSP.log`.
 
 ## License
 
